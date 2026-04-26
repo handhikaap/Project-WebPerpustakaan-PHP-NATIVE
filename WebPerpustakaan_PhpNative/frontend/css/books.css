@@ -1,0 +1,120 @@
+body {
+  background: linear-gradient(135deg, #e8f5e9, #f4fff9);
+  font-family: 'Poppins', sans-serif;
+  color: #1b4332;
+}
+h2 {
+  font-weight: 600;
+}
+
+/* === Statistik Buku === */
+.stats-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+.stat-box {
+  flex: 1;
+  min-width: 220px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: 0.3s;
+}
+.stat-box:hover {
+  transform: translateY(-4px);
+}
+.stat-box i {
+  font-size: 2rem;
+  color: #2d6a4f;
+  margin-bottom: 10px;
+}
+.stat-box h5 {
+  font-weight: 600;
+  color: #2d6a4f;
+}
+.stat-box p {
+  color: #4f7162;
+  font-size: 0.9rem;
+}
+
+/* === Card Buku === */
+.book-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 20px;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+    position: relative;
+    overflow: hidden;
+}
+.book-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+.book-card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 6px;
+    background: linear-gradient(90deg, #43a047, #66bb6a);
+}
+.book-icon i {
+    font-size: 2.2rem;
+    color: #2d6a4f;
+}
+.book-info h5 {
+    color: #1b4332;
+}
+.book-actions .btn {
+    font-weight: 500;
+    border-radius: 25px;
+    padding: 6px 14px;
+}
+.modal-content {
+    border-radius: 15px;
+}
+
+/* === Seksi Tambahan === */
+.extra-section {
+  margin-top: 50px;
+}
+.info-card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.07);
+  padding: 25px;
+  transition: 0.3s;
+}
+.info-card:hover {
+  transform: translateY(-6px);
+}
+.info-card h4 {
+  color: #2e7d32;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+.info-card p {
+  color: #4f7162;
+  font-size: 0.95rem;
+}
+.book-list ul {
+  list-style: none;
+  padding-left: 0;
+}
+.book-list li {
+  background: #f1f8f4;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  color: #2d6a4f;
+  transition: 0.3s;
+}
+.book-list li:hover {
+  background: #dff5e3;
+}
+

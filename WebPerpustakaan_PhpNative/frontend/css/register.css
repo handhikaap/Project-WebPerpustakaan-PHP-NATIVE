@@ -1,0 +1,116 @@
+
+    body {
+      background: linear-gradient(135deg, #a8e6cf 0%, #d8f3dc 100%);
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .register-container {
+      width: 95%;
+      max-width: 460px;
+      background: #ffffffdd;
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+      backdrop-filter: blur(10px);
+      padding: 45px 35px;
+      position: relative;
+      overflow: hidden;
+      animation: fadeIn 0.8s ease;
+    }
+
+    /* Hiasan latar */
+    .register-container::before {
+      content: "";
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 150px;
+      height: 150px;
+      background: radial-gradient(circle, #74c69d 0%, transparent 70%);
+      opacity: 0.4;
+      z-index: 0;
+    }
+
+    .register-header {
+      text-align: center;
+      margin-bottom: 30px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .register-header img {
+      width: 80px;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.2));
+    }
+
+    h2 {
+      font-weight: 600;
+      color: #1b4332;
+    }
+
+    .form-label {
+      font-weight: 500;
+      color: #2b4d3f;
+    }
+
+    .form-control {
+      border-radius: 12px;
+      border: 1.5px solid #a8dadc;
+      transition: all 0.3s ease;
+    }
+
+    .form-control:focus {
+      border-color: #40916c;
+      box-shadow: 0 0 8px rgba(64,145,108,0.3);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #40916c, #2d6a4f);
+      border: none;
+      border-radius: 12px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      transform: scale(1.02);
+      background: linear-gradient(135deg, #2d6a4f, #1b4332);
+    }
+
+    .alert-info {
+      background-color: #d8f3dc;
+      color: #1b4332;
+      border: none;
+      border-radius: 10px;
+      font-size: 0.95rem;
+    }
+
+    .login-link {
+      color: #2d6a4f;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .login-link:hover {
+      text-decoration: underline;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsif */
+    @media (max-width: 576px) {
+      .register-container {
+        padding: 35px 25px;
+      }
+      .register-header img {
+        width: 70px;
+      }
+    }

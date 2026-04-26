@@ -1,0 +1,36 @@
+
+        .site-footer {
+            background: linear-gradient(90deg, #2d6a4f 0%, #40916c 100%);
+            color: #d8f3dc;
+            box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.15);
+            border-top: 3px solid #95d5b2;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .footer-text {
+            font-weight: 500;
+            color: #d8f3dc;
+        }
+
+        .site-footer em {
+            color: #b7e4c7;
+        }
+
+        .site-footer a {
+            color: #b7e4c7;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .site-footer a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+ 

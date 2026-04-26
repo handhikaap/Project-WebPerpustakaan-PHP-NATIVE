@@ -1,0 +1,78 @@
+
+        body {
+            background: #f4fdf7;
+            font-family: 'Poppins', sans-serif;
+            color: #2d6a4f;
+        }
+
+        /* ====== NAVBAR STYLING ====== */
+        .navbar {
+            background: linear-gradient(90deg, #40916c 0%, #2d6a4f 100%);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            border-bottom: 3px solid #95d5b2;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #d8f3dc !important;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .navbar-brand i {
+            font-size: 1.7rem;
+            color: #b7e4c7;
+        }
+
+        .navbar-nav .nav-link {
+            color: #e9f5eb !important;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #b7e4c7 !important;
+        }
+
+        .navbar-text {
+            color: #d8f3dc;
+            font-weight: 500;
+        }
+
+        .btn-logout {
+            background-color: #52b788;
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            color: white !important;
+            transition: all 0.3s ease;
+        }
+
+        .btn-logout:hover {
+            background-color: #40916c;
+            transform: translateY(-2px);
+        }
+
+        /* ====== HEADER TITLE (opsional di setiap halaman) ====== */
+        .page-header {
+            background: linear-gradient(135deg, #95d5b2 0%, #d8f3dc 100%);
+            border-radius: 15px;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 25px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .page-header h1 {
+            font-weight: 700;
+            color: #1b4332;
+        }
+
+        .page-header p {
+            color: #2d6a4f;
+            font-size: 1.1rem;
+        }
+  

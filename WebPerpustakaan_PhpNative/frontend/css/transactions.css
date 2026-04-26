@@ -1,0 +1,92 @@
+
+body {
+  background: #f8fafb;
+  font-family: 'Poppins', sans-serif;
+}
+.card-dashboard {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+  padding: 25px;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+}
+.card-dashboard:hover {
+  transform: translateY(-4px);
+}
+h4 {
+  font-weight: 600;
+  color: #37474f;
+}
+.btn-success {
+  background: linear-gradient(90deg, #43a047, #66bb6a);
+  border: none;
+  transition: 0.3s;
+}
+.btn-success:hover {
+  background: linear-gradient(90deg, #2e7d32, #43a047);
+}
+.badge {
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  text-transform: capitalize;
+}
+.timeline {
+  position: relative;
+  margin-top: 20px;
+  padding-left: 30px;
+  border-left: 3px solid #66bb6a;
+}
+.timeline-item {
+  margin-bottom: 25px;
+  position: relative;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -11px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  background: #43a047;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #e8f5e9;
+}
+.timeline-item .timeline-content {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  padding: 15px 20px;
+  transition: 0.3s;
+}
+.timeline-item:hover .timeline-content {
+  background: #f1f8e9;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+.timeline-item h6 {
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #2e7d32;
+}
+.timeline-item small {
+  color: #607d8b;
+}
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.filter-buttons .btn {
+  border-radius: 20px;
+  font-weight: 500;
+}
+.modal-content {
+  border-radius: 16px;
+}
+.modal-header {
+  background: linear-gradient(90deg, #43a047, #66bb6a);
+  color: white;
+}

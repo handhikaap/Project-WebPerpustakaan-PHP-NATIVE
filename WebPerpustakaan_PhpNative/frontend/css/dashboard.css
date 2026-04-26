@@ -1,0 +1,86 @@
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #e6f4ea 0%, #d9f7d5 100%);
+        color: #2d6a4f;
+        overflow-x: hidden;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-in { animation: fadeIn 1s ease-in-out; }
+
+    .dashboard-header {
+        background: linear-gradient(135deg, #40916c, #2d6a4f);
+        color: white;
+        border-radius: 20px;
+        padding: 50px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        margin-bottom: 40px;
+    }
+
+    .dashboard-header h1 { font-weight: 600; font-size: 2.5rem; }
+    .dashboard-header p { font-size: 1.1rem; color: #e6ffe9; }
+
+    .card-dashboard {
+        background: #fff;
+        border-radius: 18px;
+        box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+        padding: 25px;
+        text-align: center;
+        transition: 0.3s;
+    }
+
+    .card-dashboard:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+    }
+
+    .info-card {
+        background: #ffffff;
+        border-radius: 18px;
+        padding: 25px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.07);
+        transition: 0.3s;
+        height: 100%;
+    }
+
+    .info-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .news-img {
+        width: 100%;
+        border-radius: 12px;
+        margin-bottom: 10px;
+    }
+
+    .badge-green {
+        background-color: #52b788;
+        color: white;
+        border-radius: 10px;
+        padding: 5px 10px;
+        font-size: 0.8rem;
+    }
+
+    .quote-carousel {
+        background: linear-gradient(135deg, #52b788, #40916c);
+        color: white;
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        margin-top: 60px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    footer {
+        margin-top: 60px;
+        padding: 20px 0;
+        text-align: center;
+        color: #4f7162;
+    }
+
+    .icon-bg { font-size: 2.5rem; color: #52b788; margin-bottom: 10px; }
